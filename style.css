@@ -1,0 +1,51 @@
+.container {
+    height: calc(100vh - 64px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.input {
+    flex-direction: column;
+    display: flex;
+}
+
+input {
+    margin: 5px;
+}
+
+.resultado {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+}
+
+.result {
+    font-size: large;
+    font-family: Bebas Neue;
+    color: rgb(0, 0, 0);
+}
+
+body {
+    background-color: black;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+}
+
+.box {
+    justify-content: center;
+    align-content: center;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
